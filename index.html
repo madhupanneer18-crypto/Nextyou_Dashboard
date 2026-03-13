@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>NextYou Career Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+
+<body>
+
+<h1>NextYou Career Simulation</h1>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Enter Your Details</h2>
+
+<input type="text" id="name" placeholder="Enter your name">
+
+<select id="career">
+<option>Software Engineer</option>
+<option>Data Scientist</option>
+<option>Product Manager</option>
+</select>
+
+<button onclick="analyze()">Analyze Career</button>
+
+</div>
+
+<div class="card">
+<h2>Skill Gap</h2>
+<p id="skillResult"></p>
+</div>
+
+<div class="card">
+<h2>Burnout Risk</h2>
+<p id="burnout"></p>
+</div>
+
+<div class="card">
+<h2>Corporate Reality</h2>
+<p id="workHours"></p>
+<p id="stressLevel"></p>
+<p id="promotion"></p>
+<p id="jobStability"></p>
+</div>
+
+<div class="card">
+<h2>Career Readiness Score</h2>
+<h3 id="score"></h3>
+<p id="recommendation"></p>
+</div>
+
+<div class="card">
+<h2>Future Job Demand</h2>
+<p id="jobDemand"></p>
+</div>
+
+</div>
+
+
+<div class="simulation-container">
+
+<div class="card">
+
+<h2>Career Growth Simulation</h2>
+
+<canvas id="careerChart"></canvas>
+
+</div>
+
+
+<div class="card">
+
+<h2>Career Simulation (Year)</h2>
+
+<input type="range" id="yearSlider" min="1" max="20" value="1" oninput="simulateYear()">
+
+<p>Selected Year: <span id="yearValue">1</span></p>
+
+<p>Estimated Salary: <span id="salaryOutput">-</span></p>
+
+</div>
+
+</div>
+
+<button onclick="downloadReport()">Download Career Report (PDF)</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
